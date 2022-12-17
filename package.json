@@ -60,8 +60,8 @@
   },
   "dependencies": {
     "min-dash": "^4.0.0",
-    "moddle": "^6.0.0",
-    "moddle-xml": "^10.0.0"
+    "moddle": "^7.0.0-exp.1",
+    "moddle-xml": "^11.0.0-exp.0"
   },
   "files": [
     "dist",
