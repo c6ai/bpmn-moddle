@@ -14,5 +14,5 @@ export function readFile(filename) {
 }
 
 export function createModdle(additionalPackages, options) {
-  return new SimpleBpmnModdle(additionalPackages, options);
+  return new SimpleBpmnModdle(additionalPackages, options || { strict: true });
 }
